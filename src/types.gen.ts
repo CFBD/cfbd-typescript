@@ -1406,6 +1406,7 @@ export type Play = {
 };
 
 export type PlayerGamePredictedPointsAdded = {
+    gameId: number;
     season: number;
     week: number;
     seasonType: SeasonType;
