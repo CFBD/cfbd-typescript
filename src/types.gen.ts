@@ -2642,6 +2642,8 @@ export type RosterPlayer = {
     weight: (number) | null;
     jersey: (number) | null;
     /**
+     * Unknown class may appear as 1 or the requested season.
+     * Do not use this field to determine class or eligibility.
      * @deprecated
      */
     year: number;

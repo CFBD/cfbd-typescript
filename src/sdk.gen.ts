@@ -96,7 +96,7 @@ export const getTeamsAts = <ThrowOnError extends boolean = false>(options: Optio
 };
 
 /**
- * Returns historical roster data.
+ * Returns roster membership for the requested season.
  */
 export const getRoster = <ThrowOnError extends boolean = false>(options?: OptionsLegacyParser<GetRosterData, ThrowOnError>) => {
     return (options?.client ?? client).get<GetRosterResponse, GetRosterError, ThrowOnError>({
